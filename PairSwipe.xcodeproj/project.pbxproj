@@ -30,6 +30,7 @@
 		B20000000000000000000001 /* PairSwipeTVApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000101 /* PairSwipeTVApp.swift */; };
 		B20000000000000000000002 /* TVShortlistSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000102 /* TVShortlistSession.swift */; };
 		B20000000000000000000003 /* TVShortlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000103 /* TVShortlistView.swift */; };
+		BC0000000000000000000001 /* TonightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000002 /* TonightView.swift */; };
 		B20000000000000000000004 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000121 /* GoogleService-Info.plist */; };
 		B20000000000000000000005 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000130 /* FirebaseAuth */; };
 		B20000000000000000000006 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000131 /* FirebaseCore */; };
@@ -61,6 +62,7 @@
 		B20000000000000000000101 /* PairSwipeTVApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairSwipeTVApp.swift; sourceTree = "<group>"; };
 		B20000000000000000000102 /* TVShortlistSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVShortlistSession.swift; sourceTree = "<group>"; };
 		B20000000000000000000103 /* TVShortlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVShortlistView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000002 /* TonightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TonightView.swift; sourceTree = "<group>"; };
 		B20000000000000000000104 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		B20000000000000000000105 /* AppConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = AppConfig.xcconfig; sourceTree = "<group>"; };
 		B20000000000000000000106 /* Secrets.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.example.xcconfig; sourceTree = "<group>"; };
@@ -167,6 +169,7 @@
 				B20000000000000000000101 /* PairSwipeTVApp.swift */,
 				B20000000000000000000102 /* TVShortlistSession.swift */,
 				B20000000000000000000103 /* TVShortlistView.swift */,
+				BC0000000000000000000002 /* TonightView.swift */,
 				B20000000000000000000104 /* Info.plist */,
 			);
 			path = PairSwipeTV;
@@ -317,6 +320,7 @@
 				B20000000000000000000001 /* PairSwipeTVApp.swift in Sources */,
 				B20000000000000000000002 /* TVShortlistSession.swift in Sources */,
 				B20000000000000000000003 /* TVShortlistView.swift in Sources */,
+				BC0000000000000000000001 /* TonightView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
