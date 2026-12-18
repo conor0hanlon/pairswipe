@@ -2,6 +2,7 @@ import SwiftUI
 
 struct TVShortlistView: View {
     @EnvironmentObject private var session: TVShortlistSession
+    @State private var showingTonight = false
     @State private var inviteCode = ""
     @State private var selectedTitle: TVShortlistTitle?
 
@@ -28,6 +29,7 @@ struct TVShortlistView: View {
         } message: {
             Text(session.errorMessage ?? "")
         }
+        .sheet(isPresented: $showingTonight) { TonightView() }
         .sheet(item: $selectedTitle) { title in
             TVTitleDetailView(title: title)
         }
@@ -53,6 +55,8 @@ struct TVShortlistView: View {
                     .font(.title3)
                     .foregroundStyle(.white.opacity(0.72))
             }
+
+            Button("Choose tonight with two phones") { showingTonight = true }
 
             HStack(spacing: 22) {
                 TextField("Room code", text: $inviteCode)
@@ -84,6 +88,7 @@ struct TVShortlistView: View {
 
                 Spacer()
 
+                Button("Choose tonight") { showingTonight = true }
                 Button("Change Room") {
                     session.disconnect()
                 }
@@ -201,6 +206,7 @@ private struct TVTitleDetailView: View {
                         .font(.title3.bold())
                 }
 
+                SavedTitlePlaybackButton(title: title)
                 Button("Back to Shortlist") { dismiss() }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)

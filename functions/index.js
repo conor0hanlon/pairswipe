@@ -1,4 +1,4 @@
-const functions = require("firebase-functions");
+const functions = require("firebase-functions/v1");
 const admin = require("firebase-admin");
 
 admin.initializeApp();
@@ -52,3 +52,5 @@ exports.onVoteWrite = functions.firestore
 
     return null;
   });
+
+exports.tonight = require("./tonight").endpoint;
