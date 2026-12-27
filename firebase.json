@@ -18,5 +18,17 @@
         "*.local"
       ]
     }
-  ]
+  ],
+  "hosting": {
+    "public": "public",
+    "rewrites": [
+      {
+        "source": "/api/tonight",
+        "function": {
+          "functionId": "tonight",
+          "region": "us-central1"
+        }
+      }
+    ]
+  }
 }

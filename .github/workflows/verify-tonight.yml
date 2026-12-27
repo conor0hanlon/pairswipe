@@ -1,0 +1,14 @@
+name: Verify Tonight
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  tv:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test functions/tonightRules.test.js
+      - run: |
+          cp -n Config/Secrets.example.xcconfig Config/Secrets.xcconfig
+          cp -n PairSwipe/GoogleService-Info.example.plist PairSwipe/GoogleService-Info.plist
+          xcodebuild -project PairSwipe.xcodeproj -scheme PairSwipeTV -destination 'generic/platform=tvOS Simulator' CODE_SIGNING_ALLOWED=NO build
